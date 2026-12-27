@@ -42,7 +42,7 @@ export default function Footer() {
         className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
         href="/essays"
       >
-        <p className="ml-2 h-7">Essays</p>
+        <p className="ml-2 h-7">Posts</p>
       </a>
     </li>
       </ul>
